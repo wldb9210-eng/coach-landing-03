@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAREA — Return to your rhythm</title>
+  <meta name="description" content="Coastal coaching for women ready to slow down and come home to themselves.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Inter:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- SVG Filters (hidden) -->
+  <svg style="position:absolute;width:0;height:0;" aria-hidden="true">
+    <filter id="paper-texture">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="5" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feBlend in="SourceGraphic" in2="gray" mode="multiply"/>
+    </filter>
+    <filter id="film-grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" stitchTiles="stitch" result="grain"/>
+      <feColorMatrix type="saturate" values="0" in="grain" result="gray"/>
+      <feBlend in="SourceGraphic" in2="gray" mode="overlay"/>
+    </filter>
+  </svg>
+
+  <!-- Vignette -->
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- Ambient sun glow -->
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Cursor light trail (desktop only) -->
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Floating particles -->
+  <div class="particles" aria-hidden="true"></div>
+
+  <!-- ========== 01 NAV ========== -->
+  <nav class="nav">
+    <ul class="nav__menu">
+      <li><a href="#product">Work With Me</a></li>
+      <li><a href="#process">About</a></li>
+      <li><a href="#testimonial">Retreats</a></li>
+      <li><a href="#faq">Journal</a></li>
+    </ul>
+    <a href="#" class="nav__logo">MAREA</a>
+    <a href="#final-cta" class="btn btn--sm">Book a Call</a>
+  </nav>
+
+  <!-- ========== 02 HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="assets/images/img-08.jpg" alt="Woman emerging from the sea" class="hero__img img-filter-b">
+    </div>
+    <div class="hero__grain" aria-hidden="true"></div>
+    <div class="hero__sun-leak" aria-hidden="true"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__content">
+      <span class="label label--light">— SLOW COACHING</span>
+      <h1 class="hero__headline" data-word-reveal>
+        Return to your<br><em>rhythm.</em>
+      </h1>
+      <p class="hero__sub">Coastal coaching for women ready to slow down and come home to themselves.</p>
+    </div>
+    <a href="#final-cta" class="btn btn--yellow hero__cta">Book a Free Discovery Call</a>
+  </section>
+
+  <!-- ========== 03 SOCIAL PROOF ========== -->
+  <section class="social-proof" id="social-proof">
+    <blockquote class="social-proof__quote fade-in">
+      &ldquo;A quiet return to what was always there.&rdquo;
+    </blockquote>
+    <div class="social-proof__logos fade-in">
+      <span>GOOP</span>
+      <span>Wellness+</span>
+      <span>Mindbodygreen</span>
+      <span>Well+Good</span>
+      <span>Thrive</span>
+    </div>
+  </section>
+
+  <!-- ========== 04 PROBLEM ========== -->
+  <section class="problem" id="problem">
+    <div class="problem__bg">
+      <img src="assets/images/img-04.jpg" alt="Deep ocean" class="img-filter-d">
+      <div class="film-grain" aria-hidden="true"></div>
+      <div class="problem__warm-overlay" aria-hidden="true"></div>
+    </div>
+    <div class="problem__text fade-in">
+      <span class="label">(01) THE PROBLEM</span>
+      <h2>You've been running on empty.</h2>
+      <p>And somewhere along the way, you stopped hearing your own voice. The calendar keeps filling. The rest never comes. You're not broken — you're just overdue for a return.</p>
+    </div>
+  </section>
+
+  <!-- ========== 05 SOLUTION ========== -->
+  <section class="solution" id="solution">
+    <div class="solution__header fade-in">
+      <span class="label">(02) THE RETURN</span>
+      <h2>Three gentle steps back to yourself.</h2>
+    </div>
+    <div class="solution__cards">
+      <div class="solution__card fade-in">
+        <div class="solution__card-img">
+          <img src="assets/images/img-03.jpg" alt="Slow down" class="img-filter-a">
+          <div class="film-grain" aria-hidden="true"></div>
+        </div>
+        <h3><em>Slow down.</em></h3>
+        <p>Release the pace that's been running you. Breathe into the space between.</p>
+      </div>
+      <div class="solution__card fade-in">
+        <div class="solution__card-img">
+          <img src="assets/images/img-06.jpg" alt="Listen in" class="img-filter-a">
+          <div class="film-grain" aria-hidden="true"></div>
+        </div>
+        <h3><em>Listen in.</em></h3>
+        <p>Your body has been speaking. Together, we learn to hear what it's been saying.</p>
+      </div>
+      <div class="solution__card fade-in">
+        <div class="solution__card-img">
+          <img src="assets/images/img-02.jpg" alt="Return" class="img-filter-b">
+          <div class="film-grain" aria-hidden="true"></div>
+        </div>
+        <h3><em>Return.</em></h3>
+        <p>Come home to the rhythm that was always yours. Not a new you — the real you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 06 PROCESS ========== -->
+  <section class="process" id="process">
+    <div class="process__left fade-in">
+      <span class="label">(03) THE JOURNEY</span>
+      <h2>How we walk this together.</h2>
+      <p class="process__sub">Eight weeks. Three stages. One unhurried return.</p>
+    </div>
+    <div class="process__steps">
+      <div class="process__step fade-in">
+        <span class="process__num">01</span>
+        <div class="process__step-text">
+          <h3>Discovery Call</h3>
+          <p>A quiet 30-minute conversation. No pitch, no pressure. Just listening.</p>
+        </div>
+      </div>
+      <div class="process__step fade-in">
+        <span class="process__num">02</span>
+        <div class="process__step-text">
+          <h3>8-Week Coaching</h3>
+          <p>Weekly sessions by the sea or online. Rituals, reflections, and real integration.</p>
+        </div>
+      </div>
+      <div class="process__step fade-in">
+        <span class="process__num">03</span>
+        <div class="process__step-text">
+          <h3>Integration</h3>
+          <p>A final retreat or call. You leave with a rhythm that stays — long after our work ends.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 07 PRODUCT ========== -->
+  <section class="product" id="product">
+    <div class="product__image">
+      <img src="assets/images/img-01.jpg" alt="MAREA program" class="img-filter-c">
+      <div class="film-grain" aria-hidden="true"></div>
+    </div>
+    <div class="product__text fade-in">
+      <span class="label">(04) THE PROGRAM</span>
+      <h2>Return to<br><em>Rhythm.</em></h2>
+      <p class="product__tagline">An 8-week coastal coaching program.</p>
+      <p class="product__body">Designed for women who've spent years tending to everyone else. A quiet, intentional space to return — to your body, your pace, your knowing. Includes weekly 1:1 sessions, a seasonal retreat, and a slow integration beyond the eight weeks.</p>
+      <a href="#final-cta" class="btn btn--yellow">Learn More</a>
+    </div>
+  </section>
+
+  <!-- ========== 08 TESTIMONIAL ========== -->
+  <section class="testimonial" id="testimonial">
+    <div class="testimonial__grain" aria-hidden="true"></div>
+    <div class="testimonial__bg-image" aria-hidden="true">
+      <img src="assets/images/img-02.jpg" alt="" class="img-filter-b">
+      <div class="film-grain"></div>
+    </div>
+    <div class="testimonial__content fade-in">
+      <span class="label label--light">(05) WORDS</span>
+      <blockquote class="testimonial__quote">
+        &ldquo;For the first time in years, I remembered what my own voice sounds like.&rdquo;
+      </blockquote>
+      <div class="testimonial__author">
+        <span class="testimonial__name">— Maya K.</span>
+        <span class="testimonial__role">Founder · Brooklyn</span>
+      </div>
+    </div>
+    <div class="testimonial__side-images fade-in">
+      <div class="testimonial__img-wrap testimonial__img--1">
+        <img src="assets/images/img-05.jpg" alt="" class="img-filter-d">
+        <div class="film-grain" aria-hidden="true"></div>
+      </div>
+      <div class="testimonial__img-wrap testimonial__img--2">
+        <img src="assets/images/img-07.jpg" alt="" class="img-filter-a">
+        <div class="film-grain" aria-hidden="true"></div>
+      </div>
+      <div class="testimonial__img-wrap testimonial__img--3">
+        <img src="assets/images/img-09.jpg" alt="" class="img-filter-a">
+        <div class="film-grain" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 09 FAQ ========== -->
+  <section class="faq" id="faq">
+    <div class="faq__left fade-in">
+      <span class="label">(06) QUESTIONS</span>
+      <h2>Before we begin.</h2>
+      <p class="faq__sub"><em>Everything worth answering, quietly.</em></p>
+    </div>
+    <div class="faq__list">
+      <div class="faq-item fade-in">
+        <button class="faq-question">
+          <span>Is this therapy?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>No. This is coaching rooted in reflection and ritual. If you're in crisis or need clinical care, I'll gently refer you to someone who can meet that need.</p>
+        </div>
+      </div>
+      <div class="faq-item fade-in">
+        <button class="faq-question">
+          <span>What if I don't live near the coast?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Most of our work happens over video. The seasonal retreat is optional — the rhythm we build together travels with you, wherever you are.</p>
+        </div>
+      </div>
+      <div class="faq-item fade-in">
+        <button class="faq-question">
+          <span>How much time will this take?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>One 60-minute session per week, plus whatever rituals feel right between. The program is designed to add space to your life, not more to your list.</p>
+        </div>
+      </div>
+      <div class="faq-item fade-in">
+        <button class="faq-question">
+          <span>What if I'm not sure I'm ready?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Start with a discovery call. There's no commitment, no pressure. Sometimes the readiness comes from just beginning the conversation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 10 FINAL CTA ========== -->
+  <section class="final-cta" id="final-cta">
+    <div class="final-cta__bg">
+      <img src="assets/images/img-09.jpg" alt="" class="img-filter-a">
+      <div class="film-grain" aria-hidden="true"></div>
+    </div>
+    <div class="final-cta__overlay" aria-hidden="true"></div>
+    <div class="final-cta__glow" aria-hidden="true"></div>
+    <div class="final-cta__content fade-in">
+      <span class="label label--light">(07) BEGIN</span>
+      <h2>Ready to<br><em>return?</em></h2>
+      <p>A quiet beginning. No pressure, no pitch.</p>
+      <a href="#" class="btn btn--yellow btn--pulse">Book a Free Discovery Call</a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__brand">
+      <a href="#" class="footer__logo">MAREA</a>
+      <p class="footer__tagline"><em>Coastal coaching. Slow returns.</em></p>
+    </div>
+    <div class="footer__col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#product">Work With Me</a></li>
+        <li><a href="#process">About</a></li>
+        <li><a href="#testimonial">Retreats</a></li>
+        <li><a href="#">Journal</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="mailto:hello@marea.co">hello@marea.co</a></li>
+        <li><a href="#">Newsletter</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
